@@ -1,0 +1,6 @@
+{
+  "name": "KhelOS Dashboard",
+  "description": "The world's first AI-powered Digital Operating System for Sports. Universal sports identity, verified digital keys, and automated talent discovery for grassroots to elite competition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
